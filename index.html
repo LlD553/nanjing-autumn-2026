@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="11 月 27–29 日南京赏秋，两人高铁旅行。栖霞山红枫、钟山灵谷梧桐、南京小吃。">
+<title>南京入秋 · 周末旅行手册</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f5f1e8; --sheet: #fffdf8; --ink: #25261f; --muted: #554f46;
+  --line: #d9d0c1; --map: #f0eadc; --river: #a4b8ac; --map-stroke: #b0a58f;
+  --hero: #292d25; --hero-ink: #fff6e5; --hero-muted: #e0d4bb;
+  --train: #875618; --map-train: #92642a; --map-sat: #aa3f26; --map-sun: #355e52;
+  --red: #a23c25; --green: #31594c; --wash-red: #f2e1d7; --wash-green: #e0e9de;
+  --shadow: 0 12px 34px #3f2e1a0d; --focus: #92491d;
+  --serif: "Songti SC", "Noto Serif CJK SC", "STSong", "SimSun", ui-serif, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { color-scheme: dark; --paper:#1c211e; --sheet:#252c26; --ink:#f6efdf; --muted:#d6ccb6; --line:#495149; --map:#30372e; --river:#5e8179; --map-stroke:#798071; --hero:#161b18; --hero-ink:#fff6e5; --hero-muted:#e0d4bb; --train:#e9bc7a; --map-train:#d8ad71; --map-sat:#ec9e83; --map-sun:#a9c8a9; --red:#f4a88e; --green:#c2ddb9; --wash-red:#473129; --wash-green:#35473a; --shadow:none; --focus:#ffd29b; }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark; --paper:#1c211e; --sheet:#252c26; --ink:#f6efdf; --muted:#d6ccb6;
+  --line:#495149; --map:#30372e; --river:#5e8179; --map-stroke:#798071;
+  --hero:#161b18; --hero-ink:#fff6e5; --hero-muted:#e0d4bb;
+  --train:#e9bc7a; --map-train:#d8ad71; --map-sat:#ec9e83; --map-sun:#a9c8a9;
+  --red:#f4a88e; --green:#c2ddb9; --wash-red:#473129; --wash-green:#35473a;
+  --shadow:none; --focus:#ffd29b;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 var(--sans); }
+a { color:inherit; text-underline-offset:.2em; }
+button, summary, a { -webkit-tap-highlight-color:transparent; }
+:focus-visible { outline:2px solid var(--focus); outline-offset:4px; border-radius:3px; }
+.wrap { width:min(1020px,100% - 44px); margin-inline:auto; }
+header { margin:26px auto 0; }
+.hero { position:relative; overflow:hidden; border-radius:9px; padding:32px clamp(22px,5.7vw,62px) 32px; background:var(--hero); color:var(--hero-ink); }
+.hero::before { content:""; position:absolute; inset:0; pointer-events:none; background:repeating-linear-gradient(99deg,transparent 0 10px,#fff2ce06 11px,transparent 12px 22px); }
+.hero > :not(.hero-art) { position:relative; }
+.hero-art { position:absolute; right:-11px; top:-7px; width:46%; height:auto; color:#b78051; opacity:.66; pointer-events:none; }
+.mast { display:flex; align-items:center; gap:10px; width:max-content; max-width:100%; font-size:.875rem; color:var(--hero-muted); }
+.mast::before { content:""; width:23px; border-top:1px solid currentColor; }
+h1,h2,h3,p { margin:0; }
+h1 { margin:8px 0 5px; font:700 clamp(2.65rem,7.2vw,5.4rem)/1.14 var(--serif); letter-spacing:.03em; }
+.hero-note { color:var(--hero-muted); font-size:.95rem; letter-spacing:.04em; }
+.focus { margin-top:23px; padding-top:19px; border-top:1px solid #f7ddb441; display:grid; grid-template-columns:1fr minmax(0,1fr); align-items:center; gap:14px 22px; }
+.focus-label { color:#f6be8c; font-size:.875rem; font-weight:650; }
+.focus h2 { font:700 clamp(1.32rem,3.7vw,2.05rem)/1.35 var(--serif); overflow-wrap:anywhere; }
+.focus time { display:block; color:var(--hero-muted); font-size:.87rem; }
+.clock { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; text-align:center; }
+.clock div { border:1px solid #f7ddb434; border-radius:5px; background:#0002; padding:6px 0 4px; }
+.clock strong { display:block; font:500 clamp(1.5rem,5vw,2.8rem)/1.08 ui-monospace,monospace; font-variant-numeric:tabular-nums; }
+.clock small { font-size:.8rem; color:var(--hero-muted); }
+[hidden] { display:none!important; }
+.nav { display:flex; flex-wrap:wrap; gap:9px 18px; padding:13px 1px; border-bottom:1px solid var(--line); color:var(--muted); align-items:center; }
+.nav a { font-size:.88rem; text-decoration:none; }
+.nav .download { margin-left:auto; color:var(--red); font-weight:650; }
+main { padding-bottom:34px; }
+section { margin-top:34px; scroll-margin-top:16px; }
+.heading { display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:12px; }
+h2 { font:700 clamp(1.65rem,4.7vw,2.28rem)/1.25 var(--serif); }
+.heading p,.note { color:var(--muted); font-size:.87rem; }
+.panel { background:var(--sheet); border:1px solid var(--line); border-radius:7px; box-shadow:var(--shadow); }
+.map-frame { padding:8px; }
+.map-svg { display:block; width:100%; height:auto; background:var(--map); border-radius:4px; }
+.map-svg text { fill:var(--ink); font-family:var(--sans); font-weight:700; paint-order:stroke fill; stroke:var(--map); stroke-width:4px; stroke-linecap:round; stroke-linejoin:round; }
+.map-svg a:hover text,.map-svg a:focus text { text-decoration:underline; }
+.map-svg .geo { fill:var(--muted); font:500 16px var(--serif); letter-spacing:.08em; }
+.river { fill:none; stroke:var(--river); stroke-width:24; opacity:.48; }
+.land { fill:none; stroke:var(--map-stroke); stroke-width:1.35; opacity:.61; }
+.route { fill:none; stroke-width:4; stroke-linecap:round; stroke-linejoin:round; }
+.trace { fill:none; stroke-width:1.2; opacity:.55; }
+.st-train { stroke:var(--map-train); } .st-sat { stroke:var(--map-sat); } .st-sun { stroke:var(--map-sun); }
+.dot { fill:var(--sheet); stroke-width:3; }
+.legend { display:flex; flex-wrap:wrap; gap:8px 20px; padding:10px 8px 5px; font-size:.85rem; color:var(--muted); }
+.legend span { display:inline-flex; align-items:center; gap:7px; }
+.legend i { display:inline-block; width:21px; height:0; border-top:3px solid var(--color); }
+.legend .overnight { width:10px; height:10px; background:var(--ink); border:0; transform:rotate(45deg); }
+.bookings { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.booking { padding:14px 15px; }
+.booking small { display:block; color:var(--green); font-weight:650; font-size:.83rem; }
+.booking h3 { font:700 1.26rem/1.35 var(--serif); margin:5px 0; }
+.booking p { font-size:.89rem; color:var(--muted); }
+.booking time { white-space:nowrap; }
+.hotel-address,.station-links { display:block; margin-top:4px; }
+.location { text-decoration-color:var(--line); text-decoration-thickness:1px; }
+.location:hover,.location:focus-visible { color:var(--red); text-decoration-color:currentColor; }
+.day { padding:20px clamp(14px,3vw,26px) 18px; margin:11px 0 0; border-top:3px solid var(--day-color,var(--train)); }
+.day-head { display:flex; align-items:baseline; justify-content:space-between; gap:7px 16px; flex-wrap:wrap; }
+.day h3 { font:700 clamp(1.45rem,4.5vw,1.95rem)/1.3 var(--serif); }
+.day-date { color:var(--day-color,var(--train)); font-weight:750; white-space:nowrap; font-size:.92rem; }
+.day-summary { margin:3px 0 12px; color:var(--muted); font-size:.92rem; }
+details { margin-bottom:8px; }
+summary { width:max-content; max-width:100%; cursor:pointer; user-select:none; padding:5px 8px; margin-left:-8px; font-size:.92rem; color:var(--day-color,var(--train)); font-weight:650; }
+summary::marker { font-size:.72em; }
+.day-map { margin:5px 0 10px; padding:5px; border:1px solid var(--line); border-radius:5px; }
+.map-actions { margin:7px 4px 3px; display:flex; flex-wrap:wrap; gap:6px; }
+.map-actions a { display:inline-block; padding:5px 9px; border:1px solid var(--line); border-radius:4px; font-size:.84rem; text-decoration:none; }
+.map-actions a:hover { border-color:var(--red); color:var(--red); }
+.map-caption { margin:6px 4px 3px; font-size:.83rem; color:var(--muted); }
+.timeline { list-style:none; padding:0; margin:8px 0 0; }
+.timeline li { display:grid; grid-template-columns:minmax(72px,116px) 1fr; gap:12px; padding:9px 0; border-top:1px solid var(--line); }
+.timeline time { display:block; font-variant-numeric:tabular-nums; font-weight:730; line-height:1.32; color:var(--day-color,var(--train)); margin-top:3px; }
+.timeline time small { display:block; font-size:.72rem; font-weight:500; color:var(--muted); }
+.timeline p { color:var(--muted); font-size:.93rem; }
+.timeline strong { color:var(--ink); }
+.tag { display:inline-block; margin-left:.35em; font-weight:700; font-size:.75rem; vertical-align:.12em; border-radius:3px; padding:0 .35em; background:var(--wash-red); color:var(--red); }
+.side-note { margin-top:9px; padding:8px 10px; border-radius:4px; color:var(--ink); font-size:.89rem; background:var(--wash-green); }
+.to-do { padding:11px 20px 11px 39px; margin:0; }
+.to-do li { margin:.35em 0; }
+.tips { padding:7px 16px; display:grid; grid-template-columns:1fr 1fr; column-gap:20px; }
+.tip { padding:9px 0; }
+.tip p { color:var(--muted); font-size:.9rem; }
+.tip strong { font-size:.94rem; }
+.tip + .tip { border-top:1px solid var(--line); }
+.tip:nth-child(2) { border-top:0; }
+footer { border-top:1px solid var(--line); color:var(--muted); font-size:.83rem; padding:12px 0 23px; }
+footer a { margin-right:8px; }
+@media (max-width:650px) {
+  .wrap { width:calc(100% - 26px); }
+  header { margin-top:12px; }
+  .hero { padding:17px 17px 18px; }
+  .hero-art { width:55%; top:1px; }
+  .focus { grid-template-columns:1fr; gap:11px; margin-top:14px; padding-top:12px; }
+  .clock strong { font-size:clamp(1.72rem,7vw,2.35rem); }
+  .nav { padding:10px 0; gap:7px 13px; }
+  .nav .download { margin-left:0; }
+  section { margin-top:25px; }
+  .heading { align-items:start; }
+  .heading p { max-width:43%; text-align:right; }
+  .bookings,.tips { grid-template-columns:1fr; }
+  .tip:nth-child(2) { border-top:1px solid var(--line); }
+  .day { padding-top:15px; }
+  .timeline li { grid-template-columns:74px 1fr; gap:8px; }
+  .map-svg .geo { font-size:19px; }
+}
+@media print {
+  .nav, .map-actions, .hero-art { display:none; }
+  .wrap { width:100%; }
+  .hero { background:white; color:#222; border:1px solid #aaa; }
+  .hero-note,.focus time,.clock small,.focus-label,.mast { color:#333; }
+  details > * { display:block; }
+  .day,.booking { break-inside:avoid; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="hero">
+    <svg class="hero-art" viewBox="0 0 430 203" aria-hidden="true">
+      <path d="M432 46C323 41 257 76 186 121c-52 33-96 53-143 59M318 52c-39-9-78-27-134-47m89 63c-30 6-45 28-56 60m-33-8c-34-2-59-12-90-34m-6 79c-11 23-23 32-42 37" fill="none" stroke="currentColor" stroke-width="2"/>
+      <g fill="#b8623e">
+        <path d="m184 5-18 9 4-12-14-2 25-6 16-8-2 12 18 4-13 12z"/>
+        <path d="m99 88-24 1 6-12-20-7 25 1 6-15 9 18 18 2-9 14z"/>
+        <path d="m217 125-3 23-9-8-13 19 5-25-15-8 20-5 6-16 10 14z"/>
+        <path d="m44 179-14 10 1-13-18-1 21-11 1-14 13 12 19-4-8 15z"/>
+        <path d="m349 48-19-8 11-8-12-14 22 8 12-13 3 21 17 8-16 9z"/>
+      </g>
+      <g fill="#d4ab6d" opacity=".85">
+        <path d="m257 30-18-9 10-7-4-14 16 9 9-12 1 17 17 6-14 11z"/>
+        <path d="m285 73-6 21-8-8-15 16 7-23-11-9 17-3 9-13 6 15z"/>
+        <path d="m130 149-12 16-5-12-15 6 13-17-7-12 18 6 14-8-1 16z"/>
+      </g>
+    </svg>
+    <p class="mast">两人周末手册 · 2026.11.27—29</p>
+    <h1>南京入秋</h1>
+    <p class="hero-note">栖霞红枫 · 灵谷梧桐 · 金陵小吃</p>
+    <div class="focus">
+      <div>
+        <p class="focus-label">此刻关注</p>
+        <h2 id="next-title" aria-live="polite">G7596 从上海虹桥出发</h2>
+        <time id="next-time" datetime="2026-11-27T19:17:00+08:00">11 月 27 日 19:17 · 北京时间 UTC+8</time>
+      </div>
+      <div id="clock" class="clock" role="timer" aria-label="距离下一行程">
+        <div><strong>--</strong><small>天</small></div>
+        <div><strong>--</strong><small>时</small></div>
+        <div><strong>--</strong><small>分</small></div>
+        <div><strong>--</strong><small>秒</small></div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav" aria-label="手册导航">
+    <a href="#map">总览地图</a><a href="#bookings">已确认</a><a href="#days">逐日行程</a><a href="#todo">待办</a><a href="#tips">实用贴士</a><a id="download" class="download" href="./" download="南京赏秋手册.html">下载离线版</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section id="map" aria-labelledby="map-title">
+    <div class="heading"><h2 id="map-title">行程总览地图</h2><p>示意图 · 点地名导航</p></div>
+    <div class="panel map-frame">
+      <svg class="map-svg" viewBox="0 0 680 370" xmlns="http://www.w3.org/2000/svg" aria-label="三天行程示意图"><title>三天行程示意图</title>
+  <path class="river" d="M-42 76C65 38 90 100 161 85S276 24 350 47s129 14 169-14c34-24 82-21 180-35"/>
+  <path class="land" d="M73 130c64-22 98-9 135-23s79-21 102-7m14 23c38-31 93-37 119-13s41 27 88 16M315 174q48-50 77-29 20 13 36 0t76 10M384 199q17-12 42-11t35 21m-114 36q46 16 91 4t75 10M50 280q30-33 75-38m29-52 22 9 34-8"/>
+  <path class="land" d="m365 154 17-17 12 18m16-14 18-22 14 21m9 0 12-11 13 16M527 85l12-16 9 12 12-16 14 19m7-4 14-13 17 17"/>
+  <text class="geo" x="54" y="153">南京</text><text class="geo" x="286" y="40">长江</text><text class="geo" x="425" y="224">钟山</text>
+  <path class="route st-train" d="M589 306C468 295 364 282 189 291Q190 248 252 205" />
+  <path class="trace st-train" d="M590 301C480 287 356 279 187 286"/>
+  <path class="route st-sat" d="M252 205C326 163 382 81 577 83Q650 108 616 133c-54 38-207-20-364 72" />
+  <path class="trace st-sat" d="M252 201C326 159 385 78 577 79"/>
+  <path class="route st-sun" d="M252 205Q342 170 472 172Q506 203 447 211Q349 240 252 205Q213 249 190 298C351 298 459 306 589 306" stroke-dasharray="8 6"/>
+  <path class="trace st-sun" d="M254 209Q344 176 472 178"/>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到桔子酒店"><rect x="244" y="197" width="16" height="16" rx="1" transform="rotate(45 252 205)" fill="var(--ink)"/><text x="241" y="183" font-size="26" text-anchor="end">桔子酒店</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到栖霞山西门"><circle class="dot st-sat" cx="577" cy="83" r="7"/><text x="577" y="59" font-size="26" text-anchor="middle">栖霞山</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E5%8D%97%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到灵谷景区南门"><circle class="dot st-sun" cx="472" cy="172" r="7"/><text x="483" y="160" font-size="26" text-anchor="start">灵谷景区</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到南京南站"><circle class="dot st-train" cx="189" cy="291" r="7"/><text x="189" y="329" font-size="26" text-anchor="middle">南京南站</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E7%AB%99+%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%97%B5%E8%A1%8C%E5%8C%BA%E7%94%B3%E8%B4%B5%E8%B7%AF1500%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到上海虹桥"><circle class="dot st-train" cx="589" cy="306" r="7"/><text x="589" y="345" font-size="26" text-anchor="middle">上海虹桥</text></a></svg>
+      <div class="legend" aria-label="地图图例">
+        <span><i style="--color:var(--map-train)"></i>周五到南京</span>
+        <span><i style="--color:var(--map-sat)"></i>周六栖霞山</span>
+        <span><i style="--color:var(--map-sun)"></i>周日灵谷、返沪</span>
+        <span><i class="overnight"></i>周五、周六同住桔子酒店</span>
+      </div>
+    </div>
+  </section>
+  <section id="bookings" aria-labelledby="bookings-title">
+    <div class="heading"><h2 id="bookings-title">已确认的预订</h2><p>北京时间 UTC+8</p></div>
+    <div class="bookings">
+      <article class="panel booking">
+        <small>周五去程 · 已出票</small><h3>G7596</h3>
+        <p><time datetime="2026-11-27T19:17:00+08:00">11/27 19:17</time> 出发 · <time datetime="2026-11-27T21:01:00+08:00">21:01</time> 抵达</p>
+        <p class="station-links"><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E7%AB%99+%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%97%B5%E8%A1%8C%E5%8C%BA%E7%94%B3%E8%B4%B5%E8%B7%AF1500%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">上海虹桥</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">南京南站</a></p><p>虹桥站 · 上海闵行区申贵路 1500 号</p>
+        <p>铁路咨询 <a href="tel:12306">12306</a></p>
+      </article>
+      <article class="panel booking">
+        <small>两晚住宿 · 已订</small><h3><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">桔子南京博物院明故宫地铁站酒店</a></h3>
+        <p><time datetime="2026-11-27">11/27</time> 入住 · <time datetime="2026-11-29">11/29</time> 退房</p>
+        <p class="hotel-address">南京市秦淮区中山东路 532-1 号</p>
+        <p>前台 <a href="tel:+862566081122">025-66081122</a> · 可寄存行李</p>
+      </article>
+      <article class="panel booking">
+        <small>周日返程 · 已出票</small><h3>G985</h3>
+        <p><time datetime="2026-11-29T15:02:00+08:00">11/29 15:02</time> 出发 · <time datetime="2026-11-29T16:10:00+08:00">16:10</time> 抵达</p>
+        <p class="station-links"><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">南京南站</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E7%AB%99+%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%97%B5%E8%A1%8C%E5%8C%BA%E7%94%B3%E8%B4%B5%E8%B7%AF1500%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">上海虹桥</a></p><p>南京南站 · 南京雨花台区玉兰路 98 号（北广场）</p>
+        <p>铁路咨询 <a href="tel:12306">12306</a></p>
+      </article>
+    </div>
+    <p class="note" style="margin-top:8px">两处景区的购票安排见逐日行程。</p>
+  </section>
+  <section id="days" aria-labelledby="days-title">
+    <div class="heading"><h2 id="days-title">逐日行程</h2><p>所有时刻均为北京时间</p></div>
+    <article class="day panel" aria-labelledby="fri-title">
+      <div class="day-head"><h3 id="fri-title">晚到南京</h3><p class="day-date">11.27 周五</p></div>
+      <p class="day-summary">虹桥出发 · 南京南换地铁 · 明故宫入住</p>
+      <details><summary>展开当日路线地图</summary>
+      <div class="day-map"><svg class="map-svg" viewBox="0 0 640 154" xmlns="http://www.w3.org/2000/svg" aria-label="周五高铁与进城示意图"><title>周五高铁与进城示意图</title><path class="land" d="M12 124q76-21 136 1t143 4q71-19 134 4t142 0l51-17M11 71q54-21 111-17m302-17q78-23 170 8"/><path class="route st-train" d="M69.0 75Q194.33333333333334 81 236.33333333333334 91Q361.6666666666667 65 403.6666666666667 75Q529.0 81 571.0 91"/><path class="trace st-train" d="M69.0 75Q194.33333333333334 81 236.33333333333334 91Q361.6666666666667 65 403.6666666666667 75Q529.0 81 571.0 91" transform="translate(0 5)"/><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E7%AB%99+%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%97%B5%E8%A1%8C%E5%8C%BA%E7%94%B3%E8%B4%B5%E8%B7%AF1500%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到上海虹桥"><circle class="dot st-train" cx="69.0" cy="75" r="7"/><text x="69.0" y="53" font-size="24" text-anchor="middle">上海虹桥</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到南京南站"><circle class="dot st-train" cx="236.33333333333334" cy="91" r="7"/><text x="236.33333333333334" y="127" font-size="24" text-anchor="middle">南京南</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到明故宫站"><circle class="dot st-train" cx="403.6666666666667" cy="75" r="7"/><text x="403.6666666666667" y="53" font-size="24" text-anchor="middle">明故宫</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到桔子酒店"><rect x="563.0" y="83" width="16" height="16" rx="1" transform="rotate(45 571.0 91)" fill="var(--ink)"/><text x="571.0" y="127" font-size="24" text-anchor="middle">桔子酒店</text></a></svg>
+        <div class="map-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">到站后导航到酒店</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">明故宫站步行到酒店</a></div><p class="map-caption">车票以 12306 为准。地铁按现场 6 号线指引。</p>
+      </div></details>
+      <ol class="timeline">
+        <li><time datetime="2026-11-27T19:17:00+08:00" data-event="G7596 从上海虹桥出发">19:17<small>UTC+8</small></time><div><strong><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E7%AB%99+%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%97%B5%E8%A1%8C%E5%8C%BA%E7%94%B3%E8%B4%B5%E8%B7%AF1500%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">上海虹桥站</a>搭 G7596</strong><p>在虹桥进站前吃晚饭。随身带乘车证件。</p></div></li>
+        <li><time datetime="2026-11-27T21:01:00+08:00" data-event="G7596 抵达南京南">21:01<small>UTC+8</small></time><div><strong>抵达<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">南京南站</a></strong><p>转地铁 6 号线，往栖霞山方向，<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">明故宫站</a>下车。晚到还饿，可以到酒店再点外卖。</p></div></li>
+        <li><time datetime="2026-11-27T21:45:00+08:00" data-event="预计到桔子酒店">21:45–22:05<small>UTC+8 · 预计</small></time><div><strong>入住<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">桔子酒店</a></strong><p>两晚同住。前台可确认周日退房后的寄存安排。</p></div></li>
+      </ol>
+    </article>
+    <article class="day panel" style="--day-color:var(--red)" aria-labelledby="sat-title">
+      <div class="day-head"><h3 id="sat-title">栖霞山红枫</h3><p class="day-date">11.28 周六</p></div>
+      <p class="day-summary">睡晚一点出发 · 西门进出 · 红叶谷留足时间</p>
+      <details><summary>展开当日路线地图</summary>
+      <div class="day-map"><svg class="map-svg" viewBox="0 0 640 154" xmlns="http://www.w3.org/2000/svg" aria-label="周六栖霞山步行示意图"><title>周六栖霞山步行示意图</title><path class="land" d="M12 124q76-21 136 1t143 4q71-19 134 4t142 0l51-17M11 71q54-21 111-17m302-17q78-23 170 8"/><path class="route st-sat" d="M69.0 75Q152.5 81 194.5 91Q278.0 65 320.0 75Q403.5 81 445.5 91Q529.0 65 571.0 75"/><path class="trace st-sat" d="M69.0 75Q152.5 81 194.5 91Q278.0 65 320.0 75Q403.5 81 445.5 91Q529.0 65 571.0 75" transform="translate(0 5)"/><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到栖霞山西门"><circle class="dot st-sat" cx="69.0" cy="75" r="7"/><text x="69.0" y="53" font-size="24" text-anchor="middle">西门</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E6%98%8E%E9%95%9C%E6%B9%96&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到明镜湖"><circle class="dot st-sat" cx="194.5" cy="91" r="7"/><text x="194.5" y="127" font-size="24" text-anchor="middle">明镜湖</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%8F%A4%E5%AF%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到栖霞古寺"><circle class="dot st-sat" cx="320.0" cy="75" r="7"/><text x="320.0" y="53" font-size="24" text-anchor="middle">栖霞寺</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E5%8D%83%E4%BD%9B%E5%B2%A9&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到千佛岩"><circle class="dot st-sat" cx="445.5" cy="91" r="7"/><text x="445.5" y="127" font-size="24" text-anchor="middle">千佛岩</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E7%BA%A2%E5%8F%B6%E8%B0%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到红叶谷"><circle class="dot st-sat" cx="571.0" cy="75" r="7"/><text x="571.0" y="53" font-size="24" text-anchor="middle">红叶谷</text></a></svg>
+        <div class="map-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E8%A5%BF%E9%97%A8&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E7%BA%A2%E5%8F%B6%E8%B0%B7&amp;travelmode=walking&amp;waypoints=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E6%98%8E%E9%95%9C%E6%B9%96%7C%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%8F%A4%E5%AF%BA%7C%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E5%8D%83%E4%BD%9B%E5%B2%A9" target="_blank" rel="noopener noreferrer">一键多点步行导航</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E7%BA%A2%E5%8F%B6%E8%B0%B7&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E8%A5%BF%E9%97%A8&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">红叶谷返回西门</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%A0%96%E9%9C%9E%E5%B1%B1%E7%AB%99&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">去程地铁</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E7%A7%A6%E6%B7%AE%E5%A4%AB%E5%AD%90%E5%BA%99%E6%96%87%E5%BE%B7%E6%A1%A5&amp;destination=%E5%8D%97%E4%BA%AC%E8%80%81%E9%97%A8%E4%B8%9C%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA&amp;travelmode=walking&amp;waypoints=%E5%8D%97%E4%BA%AC%E9%87%91%E9%99%B5%E9%95%BF%E4%B9%90%E5%9D%8A+%E9%95%BF%E4%B9%90%E8%B7%AF132%E5%8F%B7" target="_blank" rel="noopener noreferrer">可选秦淮步行路线</a></div><p class="map-caption">步行主线按图从西门进、到红叶谷。园内小路以现场指引为准。</p>
+      </div></details>
+      <ol class="timeline">
+        <li><time datetime="2026-11-28T10:30:00+08:00" data-event="出发去栖霞山">10:30<small>UTC+8</small></time><div><strong>从<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">明故宫站</a>坐 6 号线直达<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%A0%96%E9%9C%9E%E5%B1%B1%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">栖霞山站</a></strong><p>出站按西门指引走，先到<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%8F%A4%E9%95%87&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">栖霞古镇</a>吃简餐。</p></div></li>
+        <li><time datetime="2026-11-28T12:00:00+08:00" data-event="栖霞山西门入园">12:00<small>UTC+8 · 预计</small></time><div><strong>从<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">栖霞山西门</a>入园</strong><span class="tag">建议提前购票</span><p>先走<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E6%98%8E%E9%95%9C%E6%B9%96&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">明镜湖</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%8F%A4%E5%AF%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">栖霞古寺</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%AF%BA%E8%88%8D%E5%88%A9%E5%A1%94&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">舍利塔</a>、<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E5%8D%83%E4%BD%9B%E5%B2%A9&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">千佛岩</a>。红枫季成人 ¥80，在「南京栖霞山」官方公众号购票。日间开放参考 07:00–17:00 UTC+8。</p></div></li>
+        <li><time datetime="2026-11-28T14:00:00+08:00" data-event="预计到红叶谷">约 14:00<small>UTC+8</small></time><div><strong><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E7%BA%A2%E5%8F%B6%E8%B0%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">红叶谷</a>慢走拍照</strong><p>留 45–60 分钟。约 15:15 UTC+8 开始往回走，目标 16:00–16:30 UTC+8 从<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%A0%96%E9%9C%9E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">西门</a>出园。</p></div></li>
+        <li><time datetime="2026-11-28T17:45:00+08:00">17:45–18:30<small>UTC+8 · 预计</small></time><div><strong><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%9D%8E%E8%AE%B0%E6%B8%85%E7%9C%9F%E9%A6%86+%E6%89%93%E9%92%89%E5%B7%B7%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E6%89%93%E9%92%89%E5%B7%B71%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">李记清真馆（打钉巷店）</a>吃锅贴和牛杂汤</strong><p>秦淮区打钉巷 1 号。门店资料标到 19:30，建议下山后先吃再夜游。若去文体西路买<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E9%99%88%E5%AE%B6%E9%B8%AD%E5%AD%90%E5%BA%97+%E6%96%87%E4%BD%93%E8%A5%BF%E8%B7%AF%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E5%BB%BA%E9%82%BA%E5%8C%BA%E6%96%87%E4%BD%93%E8%A5%BF%E8%B7%AF139%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">陈家鸭子</a>，优先赶鸭店收档，李记按当天到店时间决定。</p></div></li>
+      </ol>
+      <p class="side-note">晚上还有体力，可从栖霞山搭 6 号线到<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E5%85%89%E5%8D%8E%E9%97%A8%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">光华门站</a>，换 5 号线到<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E5%A4%AB%E5%AD%90%E5%BA%99%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">夫子庙站</a>，走<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%A7%A6%E6%B7%AE%E5%A4%AB%E5%AD%90%E5%BA%99%E6%96%87%E5%BE%B7%E6%A1%A5&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">文德桥</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E9%87%91%E9%99%B5%E9%95%BF%E4%B9%90%E5%9D%8A+%E9%95%BF%E4%B9%90%E8%B7%AF132%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">金陵长乐坊</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E8%80%81%E9%97%A8%E4%B8%9C%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">老门东</a>。<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%A4%A7%E6%8A%A5%E6%81%A9%E5%AF%BA%E9%81%97%E5%9D%80%E6%99%AF%E5%8C%BA+%E9%9B%A8%E8%8A%B1%E8%B7%AF1%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">大报恩寺</a>适合单独留半天。</p>
+    </article>
+    <article class="day panel" style="--day-color:var(--green)" aria-labelledby="sun-title">
+      <div class="day-head"><h3 id="sun-title">灵谷梧桐与古寺</h3><p class="day-date">11.29 周日</p></div>
+      <p class="day-summary">钟山东侧短线 · 退房后轻装 · 15:02 返沪</p>
+      <details><summary>展开当日路线地图</summary>
+      <div class="day-map"><svg class="map-svg" viewBox="0 0 640 154" xmlns="http://www.w3.org/2000/svg" aria-label="周日钟山东侧灵谷步行示意图"><title>周日钟山东侧灵谷步行示意图</title><path class="land" d="M12 124q76-21 136 1t143 4q71-19 134 4t142 0l51-17M11 71q54-21 111-17m302-17q78-23 170 8"/><path class="route st-sun" d="M69.0 75Q152.5 81 194.5 91Q278.0 65 320.0 75Q403.5 81 445.5 91Q529.0 65 571.0 75"/><path class="trace st-sun" d="M69.0 75Q152.5 81 194.5 91Q278.0 65 320.0 75Q403.5 81 445.5 91Q529.0 65 571.0 75" transform="translate(0 5)"/><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E9%92%9F%E7%81%B5%E8%A1%97%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到钟灵街站"><circle class="dot st-sun" cx="69.0" cy="75" r="7"/><text x="69.0" y="53" font-size="24" text-anchor="middle">钟灵街</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA%E8%B7%AF+%E5%8D%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%AD%A6%E9%99%A2%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到灵谷寺路"><circle class="dot st-sun" cx="194.5" cy="91" r="7"/><text x="194.5" y="127" font-size="24" text-anchor="middle">灵谷寺路</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E5%8D%97%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到灵谷景区南门"><circle class="dot st-sun" cx="320.0" cy="75" r="7"/><text x="320.0" y="53" font-size="24" text-anchor="middle">灵谷南门</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E4%B8%87%E5%B7%A5%E6%B1%A0&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到万工池"><circle class="dot st-sun" cx="445.5" cy="91" r="7"/><text x="445.5" y="127" font-size="24" text-anchor="middle">万工池</text></a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA+%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="导航到灵谷寺"><circle class="dot st-sun" cx="571.0" cy="75" r="7"/><text x="571.0" y="53" font-size="24" text-anchor="middle">灵谷寺</text></a></svg>
+        <div class="map-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E9%92%9F%E7%81%B5%E8%A1%97%E7%AB%99&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA+%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA&amp;travelmode=walking&amp;waypoints=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA%E8%B7%AF+%E5%8D%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%AD%A6%E9%99%A2%E8%A5%BF%E9%97%A8%7C%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E5%8D%97%E9%97%A8%7C%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E4%B8%87%E5%B7%A5%E6%B1%A0" target="_blank" rel="noopener noreferrer">一键多点步行导航</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E5%8D%97%E9%97%A8&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E9%92%9F%E7%81%B5%E8%A1%97%E7%AB%99&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">南门回钟灵街站</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;travelmode=transit" target="_blank" rel="noopener noreferrer">回程地铁到南京南</a></div><p class="map-caption">无梁殿按当天开放情况顺路参观。徒步看现场标牌，南京南段单独导航。</p>
+      </div></details>
+      <ol class="timeline">
+        <li><time datetime="2026-11-29T10:00:00+08:00" data-event="酒店出发，去灵谷看梧桐">10:00<small>UTC+8</small></time><div><strong>退房寄存行李后出门</strong><p><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%98%8E%E6%95%85%E5%AE%AB%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">明故宫站</a>乘 2 号线往经天路，到<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E9%92%9F%E7%81%B5%E8%A1%97%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">钟灵街站</a>。沿<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA%E8%B7%AF+%E5%8D%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%AD%A6%E9%99%A2%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">灵谷寺路</a>看梧桐，步行到<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E5%8D%97%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">灵谷景区南门</a>。</p></div></li>
+        <li><time datetime="2026-11-29T10:50:00+08:00" data-event="预计抵达灵谷景区南门">10:50–11:45<small>UTC+8 · 预计</small></time><div><strong><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E4%B8%87%E5%B7%A5%E6%B1%A0&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">万工池</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA%E6%97%A0%E6%A2%81%E6%AE%BF&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">无梁殿</a> → <a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA+%E7%81%B5%E8%B0%B7%E6%99%AF%E5%8C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">灵谷寺</a> → 南门</strong><p>灵谷景区成人 ¥35，可现场购票。11 月售票 06:30–18:30 UTC+8。无梁殿看当天开放情况，<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%A1%94&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">灵谷塔</a>维修关闭，请绕开塔下。11:45 UTC+8 左右从南门往回走。</p></div></li>
+        <li><time datetime="2026-11-29T12:30:00+08:00">12:30–13:15<small>UTC+8 · 预计</small></time><div><strong>回酒店取行李，午饭按时间决定</strong><p><a class="location" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%97%E4%BA%AC+%E7%8E%84%E6%AD%A6%E5%8C%BA+%E5%B0%86%E5%86%9B%E5%B7%B7%E5%A4%A7%E7%A2%97%E7%9A%AE%E8%82%9A%E9%9D%A2" target="_blank" rel="noopener noreferrer">将军巷大碗皮肚面</a>留作市区加餐。确认店址、营业和时间再去，周日中午排队或要绕路就去<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">南京南站</a>吃。</p></div></li>
+        <li><time datetime="2026-11-29T13:15:00+08:00" data-event="取行李后出发去南京南">13:15<small>UTC+8</small></time><div><strong>离开<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A1%94%E5%AD%90%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E6%98%8E%E6%95%85%E5%AE%AB%E5%9C%B0%E9%93%81%E7%AB%99%E9%85%92%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E4%B8%AD%E5%B1%B1%E4%B8%9C%E8%B7%AF532-1%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">酒店</a>，去<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%8D%97%E7%AB%99+%E5%8D%97%E4%BA%AC%E5%B8%82%E9%9B%A8%E8%8A%B1%E5%8F%B0%E5%8C%BA%E7%8E%89%E5%85%B0%E8%B7%AF98%E5%8F%B7%E5%8C%97%E5%B9%BF%E5%9C%BA&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">南京南站</a></strong><p>从明故宫坐 6 号线，目标 14:10 UTC+8 前到高铁安检口。</p></div></li>
+        <li><time datetime="2026-11-29T15:02:00+08:00" data-event="G985 从南京南返沪">15:02<small>UTC+8</small></time><div><strong>G985 南京南发车</strong><p>返程请直接按车站屏幕确认检票口。</p></div></li>
+        <li><time datetime="2026-11-29T16:10:00+08:00" data-event="G985 抵达上海虹桥">16:10<small>UTC+8</small></time><div><strong>抵达<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E7%AB%99+%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%97%B5%E8%A1%8C%E5%8C%BA%E7%94%B3%E8%B4%B5%E8%B7%AF1500%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">上海虹桥</a></strong></div></li>
+      </ol>
+      <p class="side-note">这天拍的是灵谷寺路的梧桐。若想专程去<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E9%92%9F%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E6%B5%81%E5%BE%BD%E6%A6%AD&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">流徽榭</a>看湖景，就用它替换园内段，并在现场确认返钟灵街的接驳。想走经典梧桐大道，可坐 2 号线到<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E8%8B%9C%E8%93%BF%E5%9B%AD%E7%AB%99&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">苜蓿园</a>，把灵谷线换为<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E6%98%8E%E5%AD%9D%E9%99%B5%E7%87%95%E9%9B%80%E6%B9%96&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">燕雀湖</a>和<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E9%99%B5%E5%9B%AD%E8%B7%AF%E6%A2%A7%E6%A1%90%E5%A4%A7%E9%81%93&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">陵园路梧桐大道</a>，同样按 13:15 UTC+8 离开酒店。</p>
+    </article>
+  </section>
+  <section id="todo" aria-labelledby="todo-title">
+    <div class="heading"><h2 id="todo-title">待办清单</h2></div>
+    <ul class="panel to-do">
+      <li>在「南京栖霞山」官方公众号买 11/28 两张成人票。</li>
+      <li>出发前核对两人的往返车票和随身证件。</li>
+      <li>入住时确认周日退房后可寄存行李，并在 13:15 UTC+8 左右取走。</li>
+      <li>出发前核对陈家鸭子的分店，以及将军巷大碗皮肚面的门牌和当天营业时间。</li>
+    </ul>
+  </section>
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="heading"><h2 id="tips-title">实用贴士</h2></div>
+    <div class="panel tips">
+      <div class="tip"><strong>带一件防风外套</strong><p>山里和早晚更凉。两天都要步行，穿好走的鞋，带水。<a href="https://www.weather.com.cn/weather/101190101.shtml" target="_blank" rel="noopener noreferrer">出发前看南京预报</a></p></div>
+      <div class="tip"><strong>梧桐路段看清名称</strong><p>周日走<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E7%81%B5%E8%B0%B7%E5%AF%BA%E8%B7%AF+%E5%8D%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%AD%A6%E9%99%A2%E8%A5%BF%E9%97%A8&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">灵谷寺路</a>。<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8D%97%E4%BA%AC%E9%99%B5%E5%9B%AD%E8%B7%AF%E6%A2%A7%E6%A1%90%E5%A4%A7%E9%81%93&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">陵园路</a>在苜蓿园和明孝陵一带，两段分开安排。</p></div>
+      <div class="tip"><strong>到站留够进站时间</strong><p>周日以 13:15 UTC+8 离酒店为准。中午吃饭遇到排队，就去南京南吃。</p></div>
+      <div class="tip"><strong>保存一份离线手册</strong><p>联网时点顶部「下载离线版」，保存后可离线查看手册和示意图。Google 地图导航需联网。</p></div>
+      <div class="tip"><strong>想吃南京味</strong><p><a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%9D%8E%E8%AE%B0%E6%B8%85%E7%9C%9F%E9%A6%86+%E6%89%93%E9%92%89%E5%B7%B7%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E7%A7%A6%E6%B7%AE%E5%8C%BA%E6%89%93%E9%92%89%E5%B7%B71%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">李记清真馆</a>（打钉巷 1 号）吃牛肉锅贴，<a class="location" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E9%99%88%E5%AE%B6%E9%B8%AD%E5%AD%90%E5%BA%97+%E6%96%87%E4%BD%93%E8%A5%BF%E8%B7%AF%E5%BA%97+%E5%8D%97%E4%BA%AC%E5%B8%82%E5%BB%BA%E9%82%BA%E5%8C%BA%E6%96%87%E4%BD%93%E8%A5%BF%E8%B7%AF139%E5%8F%B7&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer">陈家鸭子店（文体西路店）</a>（文体西路 139 号）外带盐水鸭或烤鸭，门店资料标到 18:30。两家位置分开，鸭店最好先查有货再过去。</p></div>
+      <div class="tip"><strong>想加一碗皮肚面</strong><p><a class="location" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%97%E4%BA%AC+%E7%8E%84%E6%AD%A6%E5%8C%BA+%E5%B0%86%E5%86%9B%E5%B7%B7%E5%A4%A7%E7%A2%97%E7%9A%AE%E8%82%9A%E9%9D%A2" target="_blank" rel="noopener noreferrer">将军巷大碗皮肚面</a>的门牌和营业时间尚未核实，链接打开地图搜索。适合留作周六市区加餐，周日以赶车为先。</p></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p><a href="https://www.njqixiashanly.com/jqjs.jhtml" target="_blank" rel="noopener noreferrer">栖霞山票务</a><a href="https://zschina.nanjing.gov.cn/lyzx/202506/t20250623_5591074.html" target="_blank" rel="noopener noreferrer">钟山票务与交通</a><a href="https://kyfw.12306.cn/otn/leftTicket/init" target="_blank" rel="noopener noreferrer">铁路 12306</a></p>
+</footer>
+<script>
+(() => {
+  const plan = Array.from(document.querySelectorAll('[data-event]'), (el) => ({
+    label: el.dataset.event,
+    at: Date.parse(el.dateTime),
+    iso: el.dateTime,
+  })).filter(event => Number.isFinite(event.at)).sort((a, b) => a.at - b.at);
+
+  const timer = document.getElementById('clock');
+  const nextTitle = document.getElementById('next-title');
+  const nextTime = document.getElementById('next-time');
+  const counters = Array.from(timer.querySelectorAll('strong'));
+  const finishTime = new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai', month: 'numeric', day: 'numeric', weekday: 'short',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  });
+
+  let lastLabel;
+  function render() {
+    const now = Date.now();
+    const hour = new Date(now + 8 * 60 * 60 * 1000).getUTCHours();
+    const theme = hour >= 6 && hour < 18 ? 'light' : 'dark';
+    if (document.documentElement.dataset.theme !== theme) {
+      document.documentElement.dataset.theme = theme;
+    }
+
+    const next = plan.find(event => event.at > now);
+    const label = next?.label || '旅程已结束';
+    if (label !== lastLabel) {
+      nextTitle.textContent = label;
+      const last = plan[plan.length - 1];
+      nextTime.dateTime = next?.iso || last?.iso || '';
+      nextTime.textContent = next
+        ? finishTime.format(next.at) + ' · 北京时间 UTC+8'
+        : last ? finishTime.format(last.at) + ' 抵达上海虹桥 · UTC+8' : '';
+      lastLabel = label;
+    }
+
+    timer.hidden = !next;
+    if (!next) return;
+    const seconds = Math.ceil((next.at - now) / 1000);
+    const values = [
+      Math.floor(seconds / 86400),
+      Math.floor(seconds / 3600) % 24,
+      Math.floor(seconds / 60) % 60,
+      seconds % 60,
+    ];
+    counters.forEach((counter, i) => {
+      const value = String(values[i]).padStart(2, '0');
+      if (counter.textContent !== value) counter.textContent = value;
+    });
+  }
+
+  const offline = document.getElementById('download');
+  if (location.protocol === 'file:') {
+    offline.hidden = true;
+  } else {
+    const pageUrl = new URL(location.href);
+    pageUrl.hash = '';
+    offline.href = pageUrl.href;
+  }
+  render();
+  window.setInterval(render, 250);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) render();
+  });
+})();
+</script>
+</body>
+</html>
